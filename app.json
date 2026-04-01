@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Bricks Ride",
+    "slug": "bricks-customer-app",
+    "version": "1.0.0",
+    "scheme": "bricks-ride",
+    "orientation": "portrait",
+    "icon": "",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1A237E"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1A237E"
+      },
+      "package": "com.bricks.ride"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-image",
+      "expo-web-browser"
+    ]
+  }
+}
