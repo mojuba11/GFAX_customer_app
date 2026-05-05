@@ -18,8 +18,8 @@ const HomeScreen = ({ navigation }) => {
     <SafeAreaView style={styles.container}>
       <ScrollView showsVerticalScrollIndicator={false}>
         <View style={styles.header}>
-          <Text style={styles.brand}>BRICKS RIDE</Text>
-          <Text style={styles.greeting}>Hello, <Text style={styles.name}>Alex!</Text></Text>
+          <Text style={styles.brand}>GFAX</Text>
+          <Text style={styles.greeting}>Hello, <Text style={styles.name}>Yashim!</Text></Text>
           
           <TouchableOpacity 
             style={styles.searchBox} 

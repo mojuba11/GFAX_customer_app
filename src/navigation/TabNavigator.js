@@ -15,7 +15,7 @@ const TabNavigator = () => {
     <Tab.Navigator
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: '#FF9800', // Bricks Orange
+        tabBarActiveTintColor: '#FF9800', // GFAX Orange
         tabBarInactiveTintColor: '#94A3B8', // Muted Blue-Gray
         tabBarShowLabel: true,
         tabBarLabelStyle: { fontSize: 12, fontWeight: '600', marginBottom: 5 },

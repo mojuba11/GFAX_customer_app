@@ -55,7 +55,7 @@ const styles = StyleSheet.create({
     elevation: 2,
   },
   premiumCard: {
-    backgroundColor: '#1A237E', // Bricks Navy
+    backgroundColor: '#1A237E', // GFAX Navy
   },
   badge: {
     position: 'absolute',

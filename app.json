@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "Bricks Ride",
-    "slug": "bricks-customer-app",
+    "name": "GFAX",
+    "slug": "GFAX-customer-app",
     "version": "1.0.0",
-    "scheme": "bricks-ride",
+    "scheme": "GFAX-ride",
     "orientation": "portrait",
     "icon": "",
     "userInterfaceStyle": "light",
@@ -21,7 +21,7 @@
       "adaptiveIcon": {
         "backgroundColor": "#1A237E"
       },
-      "package": "com.bricks.ride"
+      "package": "com.GFAX.ride"
     },
     "plugins": [
       "expo-font",

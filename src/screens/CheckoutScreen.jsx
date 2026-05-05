@@ -48,7 +48,7 @@ const CheckoutScreen = ({ route, navigation }) => {
           onPress={() => setPaymentMethod('Wallet')}
         >
           <MaterialCommunityIcons name="wallet" size={24} color="#FF9800" />
-          <Text style={styles.paymentText}>Bricks Wallet (₦5,200.00)</Text>
+          <Text style={styles.paymentText}>GFAX Wallet (₦5,200.00)</Text>
           {paymentMethod === 'Wallet' && <Ionicons name="checkmark-circle" size={20} color="#1A237E" />}
         </TouchableOpacity>
 

@@ -13,7 +13,7 @@ const LoginScreen = ({ navigation }) => {
           <View style={styles.logoCircle}>
             <MaterialCommunityIcons name="car-connected" size={50} color="#FFF" />
           </View>
-          <Text style={styles.title}>Welcome to <Text style={{color: '#FF9800'}}>BRICKS RIDE</Text></Text>
+          <Text style={styles.title}>Welcome to <Text style={{color: '#FF9800'}}>GFAX</Text></Text>
           <Text style={styles.subtitle}>Log in to start your journey</Text>
         </View>
 

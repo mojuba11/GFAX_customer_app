@@ -16,7 +16,7 @@ const ProfileScreen = ({ navigation }) => {
   const handleLogout = () => {
     Alert.alert(
       "Log Out",
-      "Are you sure you want to log out of Bricks Ride?",
+      "Are you sure you want to log out of GFAX?",
       [
         { text: "Cancel", style: "cancel" },
         { 
@@ -107,7 +107,7 @@ const ProfileScreen = ({ navigation }) => {
           <Text style={styles.logoutText}>Log Out</Text>
         </TouchableOpacity>
         
-        <Text style={styles.versionText}>Bricks Ride v1.0.0</Text>
+        <Text style={styles.versionText}>GFAX v1.0.0</Text>
       </ScrollView>
     </SafeAreaView>
   );

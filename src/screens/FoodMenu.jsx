@@ -5,7 +5,7 @@ import { MaterialCommunityIcons } from '@expo/vector-icons';
 const FoodMenu = ({ navigation }) => {
   const restaurants = [
     { id: 1, name: "Mama Cass Kitchen", rating: "4.5", time: "20-30 min", img: "https://via.placeholder.com/150/1A237E/FFFFFF?text=Mama+Cass" },
-    { id: 2, name: "The Bricks Burger", rating: "4.8", time: "15-25 min", img: "https://via.placeholder.com/150/FF9800/FFFFFF?text=Bricks+Burger" }
+    { id: 2, name: "The GFAX Burger", rating: "4.8", time: "15-25 min", img: "https://via.placeholder.com/150/FF9800/FFFFFF?text=Bricks+Burger" }
   ];
 
   return (
